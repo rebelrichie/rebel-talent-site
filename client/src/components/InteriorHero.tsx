@@ -30,7 +30,6 @@ function filmFor(path: string): Film | null {
     path === "/contingent-tech-recruiting" ||
     path === "/fractional" ||
     path === "/fractional-recruiter-for-series-a" ||
-    path === "/hire-a-tpm" ||
     path === "/advisory" ||
     path === "/certification" ||
     path === "/free-tools"

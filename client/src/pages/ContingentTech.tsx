@@ -104,10 +104,6 @@ export default function ContingentTech() {
             <Link href="/fractional-recruiter-for-series-a" className="underline underline-offset-4">
               a fractional recruiter for a Series A startup
             </Link>
-            . A technical product manager has its own page if that is the seat blocking the roadmap:{" "}
-            <Link href="/hire-a-tpm" className="underline underline-offset-4">
-              hire a TPM
-            </Link>
             . Open seats we are already running are on{" "}
             <Link href="/jobs" className="underline underline-offset-4">
               the jobs board
