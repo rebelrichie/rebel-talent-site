@@ -69,7 +69,6 @@ const BREADCRUMBS = [
 const TEAM: { name: string; title: string; email: string; linkedin: string; photo?: string }[] = [
   { name: "Richie Lampani", title: "Founder", email: "richie@rebeltalentsystems.com", linkedin: "https://linkedin.com/in/richielampani" },
   { name: "Chris Moscato", photo: "/chris-moscato.jpg", title: "Head of Client Acquisition", email: "christopher@rebeltalentsystems.com", linkedin: "https://www.linkedin.com/in/chrismoscato/" },
-  { name: "Hannah Kerrigan", photo: "/team-hannah.webp", title: "Full Desk Recruiter", email: "hannah@rebeltalentsystems.com", linkedin: "https://www.linkedin.com/in/-hannah-kerrigan/" },
   { name: "Veronica S.", photo: "/team-veronica.webp", title: "Recruiter / Chief of Staff", email: "veronica@rebeltalentsystems.com", linkedin: "https://www.linkedin.com/in/veronica-s-26750a110/" },
   { name: "Mike Wrona", photo: "/team-mike.webp", title: "Recruitment Consultant", email: "mike@rebeltalentsystems.com", linkedin: "https://www.linkedin.com/in/wrona/" },
   { name: "Anthony Lynch", photo: "/team-anthony.webp", title: "Commercial Contingent Recruiter", email: "anthony@rebeltalentsystems.com", linkedin: "https://www.linkedin.com/in/anthonylynch/" },
